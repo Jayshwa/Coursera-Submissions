@@ -1,1 +1,11 @@
 .DS_Store
+
+# Local credentials (keep real secrets out of Git)
+.env
+.env.*
+!.env.example
+.git-credentials
+.secrets/
+*.p12
+*.pfx
+*.pem
